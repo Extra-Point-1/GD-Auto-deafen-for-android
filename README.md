@@ -97,6 +97,6 @@ To update, install the new APK over the old one, then use the download button in
 
 ## Support
 
-Questions, bugs or feedback: join the Discord server linked in the About section of this repo.
+Questions, bugs or feedback: join the Discord server[ ](https://discord.gg/furhGPE2Z).
 
 When you report a problem, include your Android version, Discord version, game version (2.208 or 2.209) and the status line from the AUTO window.
